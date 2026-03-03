@@ -1,0 +1,109 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Hedis",
+  "theme": "aspen",
+  "colors": {
+    "primary": "#1e40af",
+    "light": "#3b82f6",
+    "dark": "#1e3a8a"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/kianhub/hedis"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/kianhub/hedis"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/hermes-bytecode",
+              "concepts/fingerprinting",
+              "concepts/fuzzy-matching",
+              "concepts/database-schema"
+            ]
+          },
+          {
+            "group": "CLI Commands",
+            "pages": [
+              "commands/disassemble",
+              "commands/analyze",
+              "commands/maintain-database",
+              "commands/genopcodes",
+              "commands/packages"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/analyzing-apps",
+              "guides/building-database",
+              "guides/opcode-generation",
+              "guides/configuration"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/hbc-reader",
+              "architecture/pipeline",
+              "architecture/analyzer"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Research",
+        "groups": [
+          {
+            "group": "Academic Context",
+            "pages": [
+              "research/thesis",
+              "research/methodology",
+              "research/validation"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "API Reference",
+            "pages": [
+              "reference/bytecode-versions",
+              "reference/ir-normalization",
+              "reference/hash-types",
+              "reference/environment-variables"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/contributing",
+              "development/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
